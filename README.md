@@ -16,9 +16,22 @@ Quantity discounts: buy more of one product, pay less for each unit. The product
 
 **[Code and setup](https://github.com/alexandrkhristenko/shopify-volume-pricing)**
 
+## Checkout Rules
+
+[![CI](https://github.com/alexandrkhristenko/shopify-checkout-rules/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandrkhristenko/shopify-checkout-rules/actions/workflows/ci.yml)
+
+Checkout rules for stores that sell large items next to small ones: a unit limit, hidden delivery and payment methods, and questions about the floor and the lift. The app needs no server.
+
+[<img src="https://raw.githubusercontent.com/alexandrkhristenko/shopify-checkout-rules/main/docs/images/checkout-large.png" width="446" alt="Checkout that explains the rules for a large item and asks for the floor and the lift">](https://github.com/alexandrkhristenko/shopify-checkout-rules)
+
+- **Shopify parts:** four Functions (two validations, delivery and payment customization), two admin UI extensions, checkout and customer account UI extensions, web pixel
+- **Languages:** Rust, JavaScript with Preact
+- **Worth a look:** the server enforces the rules and the checkout UI only explains them, and one Rust crate reads the settings for all four Functions
+
+**[Code and setup](https://github.com/alexandrkhristenko/shopify-checkout-rules)**
+
 ## Planned
 
-- **Checkout rules:** cart validation, delivery and payment customization, checkout UI
 - **Bulk sync:** large data imports through the Admin API
 
 The [glossary](GLOSSARY.md) defines the terms that these repositories use.
