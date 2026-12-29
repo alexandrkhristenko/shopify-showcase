@@ -30,8 +30,18 @@ Checkout rules for stores that sell large items next to small ones: a unit limit
 
 **[Code and setup](https://github.com/alexandrkhristenko/shopify-checkout-rules)**
 
-## Planned
+## Bulk Sync
 
-- **Bulk sync:** large data imports through the Admin API
+[![CI](https://github.com/alexandrkhristenko/shopify-bulk-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandrkhristenko/shopify-bulk-sync/actions/workflows/ci.yml)
+
+Prices and stock from a supplier's CSV file with up to 50,000 rows. The merchant sees every change before it is made, and gets the failed rows back with the reasons.
+
+[![Preview of an import with the old and new prices and stock, and a warning about a big price change](https://raw.githubusercontent.com/alexandrkhristenko/shopify-bulk-sync/main/docs/images/preview.png)](https://github.com/alexandrkhristenko/shopify-bulk-sync)
+
+- **Shopify parts:** embedded admin app, bulk queries and bulk mutations of the Admin API, webhooks
+- **Languages:** TypeScript with React Router, Prisma with SQLite
+- **Worth a look:** a sale between the preview and the update is never overwritten, and an import goes on after a server restart or a lost webhook
+
+**[Code and setup](https://github.com/alexandrkhristenko/shopify-bulk-sync)**
 
 The [glossary](GLOSSARY.md) defines the terms that these repositories use.
